@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore CivicSync area-level civic signals."><title>AI area analysis — CivicSync</title><link rel="stylesheet" href="assets/styles.css"></head>
+<body>
+  <div class="top-strip"><div class="shell"><span><strong>Transparent analysis prototype</strong> · Sample data and rule-based scoring only</span><span>English · मराठी · हिंदी</span></div></div>
+  <header class="site-header"><div class="shell nav-row"><a class="brand" href="index.html"><span class="brand-mark">C</span>CivicSync</a><nav class="nav-links" aria-label="Primary navigation"><a href="index.html">Overview</a><a href="insights.html" aria-current="page">AI area analysis</a><a href="track.html">Track a report</a><a href="government.html">Government portal</a></nav><a class="nav-action" href="report.html">Report an issue <span>→</span></a><button class="menu-button" type="button" data-menu aria-label="Open navigation" aria-expanded="false">☰</button></div></header>
+  <main>
+    <section class="page-hero"><div class="shell"><div class="eyebrow">CIVICSYNC ANALYSE</div><h1>Ask about civic problems in an area.</h1><p>Search the connected data in the future; for now, explore the way CivicSync will explain patterns using a local sample dataset.</p></div></section>
+    <div class="shell ai-search-wrap">
+      <section class="ai-search">
+        <div class="ai-search-head"><div class="ai-orb">✦</div><div><b>AI civic search</b><span>Rule-based analysis · Demo / sample civic data</span></div></div>
+        <form class="search-line" data-ai-form><label class="sr-only" for="ai-query">Ask about a civic issue</label><input id="ai-query" data-ai-query required placeholder="e.g. Are there water-supply problems near Dharampeth?" autocomplete="off"><button type="submit">Analyse area</button></form>
+        <div class="prompt-chips"><button type="button" data-prompt="Water pipeline leakage near Dharampeth">Water issues in Dharampeth</button><button type="button" data-prompt="Potholes and traffic problems near Sitabuldi">Road safety near Sitabuldi</button><button type="button" data-prompt="Garbage and drainage issues in Ward 12">Sanitation in Ward 12</button></div>
+        <section class="search-result" data-ai-result aria-live="polite">
+          <div class="result-title"><div><div class="eyebrow">SAMPLE DATA ANALYSIS</div><h2><span data-result-field>Water supply</span> signal in Nagpur</h2></div><div><span class="badge high" data-result-priority>HIGH</span><div class="score"><span data-result-score>87</span><span>/100</span></div></div></div>
+          <div class="result-grid"><div><p class="result-text" data-result-summary></p><p class="muted" style="font-size:11px; margin:14px 0 0"><b>Work-order information:</b> <span data-result-work></span></p></div><div class="reason-list" data-result-reasons></div></div>
+        </section>
+      </section>
+      <section class="area-layout">
+        <article class="area-map"><div class="card-heading"><h2>Sample issue concentration</h2><p>Illustrative pattern map — not live GIS data</p></div><div class="map-panel"><span class="map-ring one"></span><span class="map-ring two"></span><span class="map-pin red"><i>!</i></span><span class="map-pin orange"><i>!</i></span><span class="map-pin teal"><i>✓</i></span></div><div class="legend"><span><i style="background:#d94d4d"></i>High priority</span><span><i style="background:#ef8354"></i>Medium priority</span><span><i style="background:#0fa3a2"></i>Resolved</span><span><i style="background:#52626d"></i>Overdue</span></div></article>
+        <div class="insight-list"><article class="insight-card"><span class="badge high">HIGH PRIORITY AREA</span><h3>Dharampeth · Water supply</h3><p>Multiple sample reports are clustered in the area. The recommendation is an inspection — not an automatic conclusion or work order.</p><a class="button ghost" href="report.html">Report a related issue →</a></article><article class="insight-card"><span class="badge ai">HOW THE SCORE WORKS</span><h3>Transparent, reviewable inputs</h3><p>Scores consider report count, severity, age, repeats, geographic concentration, category, and known planned work when a verified data source is connected.</p><button class="button ghost" type="button" data-demo-action="The full scoring explanation will be connected to the backend priority service.">View scoring method →</button></article><article class="insight-card"><span class="badge progress">DATA CONNECTION</span><h3>Ready for civic datasets</h3><p>The design separates sample reports from live sources so a future Nagpur open-data or government integration can be shown accurately.</p></article></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 CivicSync prototype</span><span>Analysis shown here uses a transparent, local sample dataset</span></div></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

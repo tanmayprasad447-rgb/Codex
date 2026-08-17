@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Submit a CivicSync civic infrastructure report."><title>Report an issue — CivicSync</title><link rel="stylesheet" href="assets/styles.css"></head>
+<body>
+  <div class="top-strip"><div class="shell"><span><strong>Nagpur civic-tech prototype</strong> · Reports are stored locally until the backend is connected</span><span>English · मराठी · हिंदी</span></div></div>
+  <header class="site-header"><div class="shell nav-row"><a class="brand" href="index.html"><span class="brand-mark">C</span>CivicSync</a><nav class="nav-links" aria-label="Primary navigation"><a href="index.html">Overview</a><a href="insights.html">AI area analysis</a><a href="track.html">Track a report</a><a href="government.html">Government portal</a></nav><a class="nav-action" href="report.html" aria-current="page">Report an issue <span>→</span></a><button class="menu-button" type="button" data-menu aria-label="Open navigation" aria-expanded="false">☰</button></div></header>
+  <main>
+    <section class="page-hero"><div class="shell"><div class="eyebrow">Citizen report</div><h1>Report a civic issue</h1><p>Give civic teams the details they need to inspect, assign, and follow through. Fields marked with * are required.</p></div></section>
+    <div class="shell crumbs"><a href="index.html">CivicSync</a> / Report an issue</div>
+    <div class="shell content-grid">
+      <section class="card form-card">
+        <div class="card-heading"><h2>What needs attention?</h2><p>A precise description and location help the system identify similar reports and route this case for review.</p></div>
+        <div class="notice card" data-submission-confirmation hidden style="padding:14px; margin:-6px 0 20px"></div>
+        <form data-complaint-form>
+          <div class="form-grid">
+            <div class="field"><label for="name">Your name *</label><input id="name" name="name" required autocomplete="name" placeholder="e.g. Ananya Kulkarni"></div>
+            <div class="field"><label for="contact">Phone or email *</label><input id="contact" name="contact" required placeholder="For case updates"></div>
+            <div class="field"><label for="category">Problem category *</label><select id="category" name="category" required><option value="">Select a category</option><option>Water</option><option>Sewage</option><option>Drainage</option><option>Road</option><option>Streetlight</option><option>Garbage</option><option>Traffic</option><option>Sanitation</option><option>Other</option></select></div>
+            <div class="field"><label for="ward">Ward *</label><input id="ward" name="ward" required placeholder="e.g. 16"></div>
+            <div class="field full"><label for="description">Describe the issue *</label><textarea id="description" name="description" required placeholder="What happened, where exactly is it, and how is it affecting people?"></textarea><div class="field-help">Avoid including sensitive personal information in the description.</div></div>
+            <div class="field"><label for="area">Locality / landmark *</label><input id="area" name="area" required placeholder="e.g. Near Ambazari Lake Road"></div>
+            <div class="field"><label for="location">Location coordinates</label><input id="location" name="location" placeholder="Latitude, longitude (optional)"><div class="field-help">Map selection will be connected when GIS is added.</div></div>
+            <div class="field full"><label>How urgent is this? *</label><div class="severity-group"><label class="severity-choice"><input name="severity" type="radio" value="Low" required><span>Low<br><small>minor disruption</small></span></label><label class="severity-choice"><input name="severity" type="radio" value="Medium"><span>Medium<br><small>needs attention</small></span></label><label class="severity-choice"><input name="severity" type="radio" value="High"><span>High<br><small>immediate risk</small></span></label></div></div>
+            <div class="field full"><label>Add photos or video</label><div class="upload-area"><b>Choose evidence</b> or drag it here<br><span>Frontend preview only — secure uploads will be enabled with the backend.</span></div></div>
+          </div>
+          <div class="form-actions"><span class="small">By submitting, you confirm the information is accurate to the best of your knowledge.</span><button class="button primary" type="submit">Submit report <span>→</span></button></div>
+        </form>
+      </section>
+      <aside class="side-stack">
+        <section class="card side-card"><h3>What happens next?</h3><ol class="help-list"><li>Your report receives a reference ID</li><li>Priority factors are assessed transparently</li><li>The recommended department reviews assignment</li><li>Updates and deadlines appear in your tracking view</li></ol></section>
+        <section class="card side-card notice"><div class="eyebrow">Prototype notice</div><h3>Not yet sent to government</h3><p>This frontend demonstrates the citizen experience. Until the FastAPI backend and official data integrations are active, reports are only saved in this browser.</p></section>
+        <section class="card side-card"><h3>Already reported?</h3><p>Use your CivicSync reference number to view the current case timeline.</p><a class="button ghost" href="track.html">Track a report →</a></section>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell"><div class="footer-bottom"><span>© 2026 CivicSync prototype</span><span>Sample civic data · Not connected to official government records</span></div></div></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

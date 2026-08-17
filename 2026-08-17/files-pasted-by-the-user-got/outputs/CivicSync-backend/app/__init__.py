@@ -1,0 +1,1 @@
+"""CivicSync FastAPI backend."""
